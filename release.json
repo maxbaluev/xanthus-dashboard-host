@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-05T23:16:34.177551+00:00",
-  "release": "2026-12-05-claim-patient-delay-letters",
-  "source_commit": "6a0edf65b2f3af85372c35b40fd2ac2036b7bfc8"
+  "built_at": "2026-12-09T00:26:40.432495+00:00",
+  "release": "2026-12-08-reconnect-and-bounded-history",
+  "source_commit": "74233bb689b9f6fa0f59bcc9e20baa82f840de87"
 }
