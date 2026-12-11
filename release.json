@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-10T18:41:31.245759+00:00",
-  "release": "2026-12-10-owner-paged-review",
-  "source_commit": "7b26a38d82bc19be4fb82c4195a2b56e7bc5e826"
+  "built_at": "2026-12-11T10:51:28.744737+00:00",
+  "release": "2026-12-11-claim-clock-and-release-stack",
+  "source_commit": "f4c8621be1d31cbbb3173763330752a3fde16b30"
 }
