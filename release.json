@@ -1,12 +1,5 @@
 {
-  "built_at": "2026-12-11T10:51:28.744737+00:00",
-  "release": "2026-12-14-session-recovery",
-  "source_commit": "f4c8621be1d31cbbb3173763330752a3fde16b30",
-  "base_release": "2026-12-11-claim-clock-and-release-stack",
-  "hosting_hotfix": {
-    "base_commit": "c7644eb8985f7ebaddda5cffd0c4c03ac3790aee",
-    "applied_at": "2026-12-14T10:21:05Z",
-    "entry": "assets/index-DL3kRIgu.js",
-    "sha256": "4d71c5f4afc2b3679c839dc636d14f5f455b9b516e31f981b09fda0edc83a59e"
-  }
+  "built_at": "2026-12-14T11:59:50.678141+00:00",
+  "release": "2026-12-14-availability",
+  "source_commit": "83a8bfb077d15c01d799f22a010eeaac703af87f"
 }
